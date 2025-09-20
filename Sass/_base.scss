@@ -1,0 +1,62 @@
+@import "_theme";
+@import url("https://fonts.googleapis.com/css2?family=Merienda+One&family=Nunito:wght@200;300;400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap");
+
+* {
+  font-family: "Nunito", sans-serif;
+}
+
+html {
+  font-size: 62%;
+  overflow-x: hidden;
+  scroll-padding-top: 7rem;
+  scroll-behavior: smooth;
+  &::-webkit-scrollbar {
+    width: 0.5rem;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: $orange-color;
+    border-radius: 1rem;
+  }
+  &::-webkit-scrollbar-track {
+    background: $white;
+  }
+}
+
+// Style All Sections
+section {
+  padding: 2rem 9%;
+}
+
+.headline {
+  margin-bottom: 3rem;
+  span {
+    color: $orange-color;
+    font-size: 1.8rem;
+  }
+  h1 {
+    font-size: 2rem;
+    color: $black;
+    text-transform: uppercase;
+    letter-spacing: .3rem;
+  }
+}
+
+.primary-button {
+    display: inline-block;
+    margin-top: 2rem;
+    color: $black;
+    letter-spacing: .3rem;
+    font-size: 1.8rem;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+
+@media (max-width: 1500px) {
+  html {
+    font-size: 55%;
+  }
+  section, .header {
+    padding: 2rem 5%;
+  }
+}

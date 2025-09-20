@@ -1,0 +1,103 @@
+@import '_theme';
+
+.footer {
+  padding: 2rem 9%;
+  background: $white;
+  box-shadow: $box-shadow;
+  .box-container {
+    @include gridView(35rem);
+    .box {
+      .logo {
+        h3 {
+          font-size: 1.8rem;
+          color: $black;
+          letter-spacing: 0.3rem;
+          text-transform: uppercase;
+          span {
+            text-transform: uppercase;
+            color: $orange-color;
+          }
+        }
+      }
+      .word {
+        font-size: 1.5rem;
+        color: $gray-color;
+        line-height: 1.8;
+        padding: 1rem 0;
+        width: 35rem;
+      }
+    }
+    .title {
+      font-size: 1.8rem;
+      color: $black;
+      text-transform: uppercase;
+      letter-spacing: 0.3rem;
+      padding: 1rem 0;
+    }
+    .link {
+      display: block;
+      color: $gray-color;
+      font-size: 1.5rem;
+      padding: 1rem 0;
+      text-transform: uppercase;
+      letter-spacing: 0.3rem;
+      &:hover {
+        color: $orange-color;
+      }
+      i {
+        color: $orange-color;
+        margin-right: 0.7rem;
+      }
+    }
+    form {
+      .input-box {
+        width: 100%;
+        background: none;
+        padding: 1.2rem;
+        margin-top: 1rem;
+        font-size: 1.8rem;
+        color: $black;
+        text-transform: none;
+        border-bottom: $border;
+        border-color: $orange-color;
+        &::placeholder {
+          text-transform: capitalize;
+        }
+      }
+      input[type="submit"] {
+        font-size: 1.5rem;
+        text-transform: uppercase;
+        letter-spacing: 0.3rem;
+        margin-top: 2rem;
+        padding: 1rem 1.5rem;
+        background: $orange-color;
+        color: $white;
+        border-radius: 0.5rem;
+        width: 25rem;
+        cursor: pointer;
+        &:hover {
+          background: $black;
+        }
+      }
+    }
+  }
+  .credit {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1.5rem 0;
+    border-top: $border;
+    p {
+      font-size: 1.5rem;
+      color: $gray-color;
+      letter-spacing: 0.3rem;
+      i {
+        color: red;
+      }
+      span {
+        color: $orange-color;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+    }
+  }
+}

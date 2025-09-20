@@ -1,0 +1,120 @@
+@import "_theme";
+
+.header {
+  .back-link {
+    span {
+      font-size: 1.8rem;
+      color: $black;
+      margin-left: 0.7rem;
+    }
+  }
+}
+
+.products-pages-banner {
+  background: url("../Assets/Images/Banner-background.jpg") no-repeat;
+  background-position: right;
+  background-size: cover;
+  padding-top: 20rem;
+  padding-bottom: 25rem;
+  .headline {
+    h1 {
+      color: $white;
+    }
+  }
+}
+
+.related {
+  .related-slider {
+    .swiper-wrapper {
+      .slide {
+        overflow: hidden;
+        border: $border;
+        border-radius: 0.5rem;
+        background: $white;
+        box-shadow: $box-shadow;
+        &:hover {
+          border-color: $orange-color;
+          .image img {
+            transform: scale(1.1);
+          }
+          .image .icons {
+            top: 0;
+          }
+        }
+        .image {
+          overflow: hidden;
+          position: relative;
+          .icons {
+            background: rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            position: absolute;
+            top: -110%;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            a {
+              padding: 0 1rem;
+              i {
+                color: $white;
+                -webkit-text-stroke: 0.1rem #130f40;
+                font-size: 3rem;
+                &:hover {
+                  -webkit-text-stroke: 0.1rem $orange-color;
+                }
+              }
+            }
+          }
+          img {
+            width: 100%;
+            height: 50rem;
+            object-fit: cover;
+          }
+        }
+        .content {
+          padding: 1rem;
+          .name {
+            color: $orange-color;
+            font-size: 1.8rem;
+            letter-spacing: 0.3rem;
+            text-transform: uppercase;
+            padding: 0.7rem 0;
+          }
+          .selling-info {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            .price {
+              color: $black;
+              font-size: 1.8rem;
+            }
+            .prev-price {
+              font-size: 1.5rem;
+              color: $gray-color;
+              text-decoration: line-through;
+            }
+            .off {
+              font-size: 1.8rem;
+              color: $orange-color;
+            }
+          }
+          .stars {
+            padding: 0.7rem 0;
+            display: flex;
+            align-items: center;
+            i {
+              color: gold;
+              font-size: 1.8rem;
+            }
+            .rank {
+              color: $gray-color;
+              font-size: 1.8rem;
+              padding-left: 0.7rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+.header {
+  background: #fff;
+  -webkit-box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+          box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 2rem 9%;
+}
+
+.header .navbar a {
+  font-size: 1.5rem;
+  color: #130f40;
+  letter-spacing: .3rem;
+  text-transform: uppercase;
+  margin-left: .7rem;
+  padding: .7rem 1rem;
+}
+
+.header .navbar a.active, .header .navbar a:hover {
+  background: #eb4d4b;
+  border-radius: .5rem;
+  color: #fff;
+}
+
+.header .logo h3 {
+  font-size: 1.8rem;
+  color: #130f40;
+  text-transform: uppercase;
+  letter-spacing: .3rem;
+}
+
+.header .logo h3 span {
+  text-transform: uppercase;
+  letter-spacing: .3rem;
+  color: #eb4d4b;
+}
+
+.header .fa-bars {
+  font-size: 2.5rem;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+  -webkit-text-stroke: .1rem #130f40;
+}
+
+.header .fa-bars:hover {
+  -webkit-text-stroke: 0.1rem #eb4d4b;
+}
+
+@media (max-width: 1100px) {
+  .header {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 860px) {
+  .header .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    -webkit-box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+            box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+            clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  }
+  .header .navbar.toggle {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  }
+  .header .navbar a {
+    display: block;
+    text-align: center;
+    margin-top: .7rem;
+  }
+  .header .fa-bars {
+    display: inline-block;
+  }
+}
+/*# sourceMappingURL=header.css.map */

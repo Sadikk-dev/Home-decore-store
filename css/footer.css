@@ -1,0 +1,129 @@
+.footer {
+  padding: 2rem 9%;
+  background: #fff;
+  -webkit-box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+          box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.footer .box-container {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (minmax(35rem, 1fr))[auto-fit];
+      grid-template-columns: repeat(auto-fit, minmax(35rem, 1fr));
+  gap: 2rem;
+}
+
+.footer .box-container .box .logo h3 {
+  font-size: 1.8rem;
+  color: #130f40;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+}
+
+.footer .box-container .box .logo h3 span {
+  text-transform: uppercase;
+  color: #eb4d4b;
+}
+
+.footer .box-container .box .word {
+  font-size: 1.5rem;
+  color: #666;
+  line-height: 1.8;
+  padding: 1rem 0;
+  width: 35rem;
+}
+
+.footer .box-container .title {
+  font-size: 1.8rem;
+  color: #130f40;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  padding: 1rem 0;
+}
+
+.footer .box-container .link {
+  display: block;
+  color: #666;
+  font-size: 1.5rem;
+  padding: 1rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+}
+
+.footer .box-container .link:hover {
+  color: #eb4d4b;
+}
+
+.footer .box-container .link i {
+  color: #eb4d4b;
+  margin-right: 0.7rem;
+}
+
+.footer .box-container form .input-box {
+  width: 100%;
+  background: none;
+  padding: 1.2rem;
+  margin-top: 1rem;
+  font-size: 1.8rem;
+  color: #130f40;
+  text-transform: none;
+  border-bottom: 0.1rem solid #666;
+  border-color: #eb4d4b;
+}
+
+.footer .box-container form .input-box::-webkit-input-placeholder {
+  text-transform: capitalize;
+}
+
+.footer .box-container form .input-box:-ms-input-placeholder {
+  text-transform: capitalize;
+}
+
+.footer .box-container form .input-box::-ms-input-placeholder {
+  text-transform: capitalize;
+}
+
+.footer .box-container form .input-box::placeholder {
+  text-transform: capitalize;
+}
+
+.footer .box-container form input[type="submit"] {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  margin-top: 2rem;
+  padding: 1rem 1.5rem;
+  background: #eb4d4b;
+  color: #fff;
+  border-radius: 0.5rem;
+  width: 25rem;
+  cursor: pointer;
+}
+
+.footer .box-container form input[type="submit"]:hover {
+  background: #130f40;
+}
+
+.footer .credit {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1.5rem 0;
+  border-top: 0.1rem solid #666;
+}
+
+.footer .credit p {
+  font-size: 1.5rem;
+  color: #666;
+  letter-spacing: 0.3rem;
+}
+
+.footer .credit p i {
+  color: red;
+}
+
+.footer .credit p span {
+  color: #eb4d4b;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+/*# sourceMappingURL=footer.css.map */

@@ -1,0 +1,20 @@
+@import "_theme";
+@import "_base";
+@import "_reset";
+@import "header";
+@import "home";
+@import "footer";
+@import "chairs";
+
+.banner {
+  background: url('../Assets/Images/Banner-background.jpg') no-repeat;
+  background-size: cover;
+  background-position: right;
+  padding-top: 20rem;
+  padding-bottom: 25rem;
+  .headline {
+    h1 {
+      color: $white;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+// Colors
+$black: #130f40;
+$white: #fff;
+$gray-color: #666;
+$orange-color: #eb4d4b;
+// Border
+$border: .1rem solid $gray-color;
+// Box Shadow
+$box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+
+@mixin gridView($value) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax($value, 1fr));
+    gap: 2rem;
+}
